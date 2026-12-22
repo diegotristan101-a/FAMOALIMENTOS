@@ -3,18 +3,11 @@
 (function(){
   const NUEVOS = ['240'];
   const TEXTO = {'240': {titulo: 'Queso Crema Sn Roque', frase: 'Para untar en pan. Viene en caja de 190 g y ya lo puedes añadir a tu pedido.', ar: 1.6, oy: '92%'}};
-  const FIESTAS = ['000', '018', '202', '251'];      // productos de la sección navideña
   const FIN_NAVIDAD = new Date(2027, 0, 7);          // el tema se quita solo ese día
   const RAIZ = document.documentElement, QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const h1 = document.querySelector('.lhero h1'), h1Normal = h1.innerHTML;
   const principal = byCode[NUEVOS[0]], t = TEXTO[NUEVOS[0]];
   if (!principal) return;
-
-  const barra = document.createElement('a');
-  barra.className = 'nv-bar';
-  document.getElementById('nav').before(barra);
-  barra.addEventListener('click', e => { e.preventDefault(); openP(principal[0]); });
-  barra.href = '#p-' + principal[0];
 
   const sec = document.createElement('section');
   sec.className = 'nv gutter'; sec.id = 'lo-nuevo'; sec.setAttribute('aria-labelledby', 'nv-t');
@@ -77,7 +70,6 @@
     if (parar) parar();
     document.querySelectorAll('.xm-solo').forEach(e => e.remove());
     RAIZ.classList.toggle('xm', navidad);
-    barra.innerHTML = navidad ? `<b>Felices fiestas</b><span><em>Llegó el </em>${t.titulo} <u>Conócelo</u></span>` : `<b>Nuevo</b><span>${t.titulo} <u>Conócelo</u></span>`;
     h1.innerHTML = navidad ? palabras('El queso de tus fiestas está aquí') : h1Normal;
     sec.innerHTML = (navidad ? rama('l') + rama('r') : '') + `<div class="nv-in">
       <button class="nv-pic" type="button" data-open="${principal[0]}" aria-label="Ver ${t.titulo}"><img src="${IMG[principal[0]]}" alt="${t.titulo}, ${principal[5]}" width="820" height="820" loading="lazy" style="--ar:${t.ar};--oy:${t.oy}"></button>
@@ -86,11 +78,10 @@
       <div class="nv-act"><button type="button" data-add="${principal[0]}">Añadir al pedido</button><button type="button" data-open="${principal[0]}">Ver detalles</button></div></div></div>`
       + (NUEVOS.length > 1 ? `<div class="nv-mas">${tarjetas(NUEVOS.slice(1))}</div>` : '');
     if (navidad) {
-      sec.insertAdjacentHTML('afterend', `<section class="xm-mesa xm-solo gutter" aria-labelledby="xm-t"><div class="in"><h2 id="xm-t">Para la mesa de las fiestas</h2><p class="t">Haz tu pedido con tiempo: la entrega tarda aproximadamente una semana (unos 6 días).</p>${tarjetas(FIESTAS)}</div></section>`);
       document.querySelector('.lhero').insertAdjacentHTML('beforeend', luces());
       nieve();
     }
-    document.querySelectorAll('#lo-nuevo .rv,.xm-mesa .rv').forEach(e => e.classList.add('in'));
+    document.querySelectorAll('#lo-nuevo .rv').forEach(e => e.classList.add('in'));
     syncCards(); marcar();
   }
   const mo = new MutationObserver(marcar);

@@ -1,12 +1,5 @@
 /* ===== Aviso de lanzamientos (propuesta 1) ===== */
-.nv-bar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:6px 16px;background:#1C438C;color:#fff;text-decoration:none;font:700 14px/1.25 "Montserrat","Segoe UI",system-ui,sans-serif;text-align:center}
-.nv-bar b{flex:none;background:#fff;color:#1C438C;border-radius:999px;padding:3px 10px;font-weight:800;font-size:12.5px}
-.nv-bar em{font-style:normal}
-.nv-bar u{text-underline-offset:3px;white-space:nowrap}
-.nv-bar:focus-visible{outline:3px solid #fff;outline-offset:-5px}
 
-/* la portada sigue cabiendo completa aunque arriba esté la barra */
-.lhero .wrap{min-height:clamp(500px,calc(100svh - var(--nav-h) - 44px - var(--demo,0px)),940px)}
 .nv{position:relative;overflow:hidden;isolation:isolate;color:#14336E;--sq:clamp(44px,5vw,72px);
   background:linear-gradient(90deg,rgba(96,184,232,.42) 50%,transparent 0) 0 0/calc(var(--sq)*2) 100%,linear-gradient(rgba(96,184,232,.42) 50%,transparent 0) 0 0/100% calc(var(--sq)*2),#fff}
 .nv-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);align-items:center;gap:clamp(20px,4vw,56px);padding-block:clamp(40px,8vh,84px)}
@@ -31,11 +24,9 @@
 @media(max-width:760px){
   .nv-in{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:28px 32px}
   .nv-act button{flex:1 1 100%}
-  .nv-bar{font-size:13px;gap:8px}.nv-bar em{display:none}
 }
 
 /* ===== Navidad (propuesta 2) ===== */
-.xm .nv-bar{background:#A3101F}.xm .nv-bar b{color:#A3101F}
 .xm .lhero .bg{filter:saturate(.8) brightness(.8)}
 .xm-luces{position:absolute;left:0;right:0;top:0;height:64px;pointer-events:none;z-index:3;overflow:hidden}
 .xm-luces svg{display:block;height:64px}
@@ -62,10 +53,6 @@
 .xm-rama.l{left:-22px}.xm-rama.r{right:-22px;transform:scaleX(-1)}
 .xm .card.es-nuevo .ph::after,.xm #subrow a.es-nuevo::after{background:#A3101F}
 
-.xm-mesa{background:var(--bg);padding-block:clamp(20px,4vh,40px) clamp(44px,8vh,84px)}
-.xm-mesa .in{max-width:1160px;margin:0 auto}
-.xm-mesa h2{font-family:var(--famo-display);font-weight:800;font-size:clamp(28px,3.4vw,46px);line-height:1.05;letter-spacing:-.012em;color:#7D0C18;text-wrap:balance;margin:0 0 8px}
-.xm-mesa p.t{font-size:16.5px;line-height:1.5;color:var(--ink-2);margin:0 0 24px;max-width:62ch}
 @media(max-width:760px){
   .xm .nv-in{padding-top:76px;gap:18px}
   .xm .nv-txt{order:-1;padding:0}
