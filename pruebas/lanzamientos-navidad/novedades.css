@@ -1,0 +1,76 @@
+/* ===== Aviso de lanzamientos (propuesta 1) ===== */
+.nv-bar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:6px 16px;background:#1C438C;color:#fff;text-decoration:none;font:700 14px/1.25 "Montserrat","Segoe UI",system-ui,sans-serif;text-align:center}
+.nv-bar b{flex:none;background:#fff;color:#1C438C;border-radius:999px;padding:3px 10px;font-weight:800;font-size:12.5px}
+.nv-bar em{font-style:normal}
+.nv-bar u{text-underline-offset:3px;white-space:nowrap}
+.nv-bar:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+
+/* la portada sigue cabiendo completa aunque arriba esté la barra */
+.lhero .wrap{min-height:clamp(500px,calc(100svh - var(--nav-h) - 44px - var(--demo,0px)),940px)}
+.nv{position:relative;overflow:hidden;isolation:isolate;color:#14336E;--sq:clamp(44px,5vw,72px);
+  background:linear-gradient(90deg,rgba(96,184,232,.42) 50%,transparent 0) 0 0/calc(var(--sq)*2) 100%,linear-gradient(rgba(96,184,232,.42) 50%,transparent 0) 0 0/100% calc(var(--sq)*2),#fff}
+.nv-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);align-items:center;gap:clamp(20px,4vw,56px);padding-block:clamp(40px,8vh,84px)}
+.nv-pic{display:block;border:0;background:none;padding:0;cursor:pointer;position:relative;width:100%}
+.nv-pic img{position:relative;display:block;width:100%;height:auto;aspect-ratio:var(--ar,1.7);object-fit:cover;object-position:50% var(--oy,60%);filter:drop-shadow(0 18px 16px rgba(20,51,110,.28));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.nv-pic:hover img{transform:translateY(-6px)}
+.nv-pic:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:20px}
+.nv-txt{background:#fff;border-radius:26px;padding:clamp(22px,3vw,38px);box-shadow:0 20px 50px rgba(20,51,110,.16)}
+.nv-tag{display:inline-block;background:#1C438C;color:#fff;border-radius:999px;padding:5px 14px;font-weight:800;font-size:14px}
+.nv h2{font-family:var(--famo-display);font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.015em;margin:14px 0 12px;text-wrap:balance}
+.nv p{font-size:17px;line-height:1.5;color:#3C4C6B;margin:0 0 20px}
+.nv-act{display:flex;flex-wrap:wrap;gap:10px}
+.nv-act button{min-height:48px;padding:0 22px;border-radius:999px;font:800 15.5px "Montserrat","Segoe UI",system-ui,sans-serif;cursor:pointer;border:2px solid #1C438C;background:#1C438C;color:#fff}
+.nv-act button+button{background:transparent;color:#1C438C}
+.nv-act button:focus-visible{outline:3px solid #60B8E8;outline-offset:3px}
+.nv-mas{max-width:1160px;margin:0 auto;padding-bottom:56px}
+
+.card.es-nuevo .ph::after{content:"Nuevo";position:absolute;left:12px;top:12px;background:#1C438C;color:#fff;font:800 12.5px/1 "Montserrat",system-ui,sans-serif;padding:7px 11px;border-radius:999px}
+#subrow a.es-nuevo::after{content:"Nuevo";margin-left:6px;background:#1C438C;color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px}
+
+@media(max-width:760px){
+  .nv-in{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:28px 32px}
+  .nv-act button{flex:1 1 100%}
+  .nv-bar{font-size:13px;gap:8px}.nv-bar em{display:none}
+}
+
+/* ===== Navidad (propuesta 2) ===== */
+.xm .nv-bar{background:#A3101F}.xm .nv-bar b{color:#A3101F}
+.xm .lhero .bg{filter:saturate(.8) brightness(.8)}
+.xm-luces{position:absolute;left:0;right:0;top:0;height:64px;pointer-events:none;z-index:3;overflow:hidden}
+.xm-luces svg{display:block;height:64px}
+.xm-luces .f{animation:xmf 3.2s ease-in-out infinite alternate}
+.xm-luces .f:nth-of-type(even){animation-delay:-3.2s}
+@keyframes xmf{from{opacity:1}to{opacity:.5}}
+.xm-nieve{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.xm .lhero .wrap{padding-top:clamp(58px,9vh,96px)}
+.xm .bhero .wrap{padding-top:58px}
+.xm .bcard::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 26'%3E%3Cpath fill='%23fff' d='M0 0h180v11c-8 0-9 7-17 7s-9-6-17-6-9 13-19 13-10-11-19-11-9 5-17 5-9-8-18-8-10 12-19 12-9-9-18-9-9 5-18 5S8 11 0 11z'/%3E%3C/svg%3E") 0 0/180px 26px repeat-x}
+.xm .bcard i{margin-top:14px}
+
+.xm .nv{background:#A3101F;color:#fff}
+.xm .nv-in{padding-block:clamp(56px,10vh,104px) 0;align-items:end}
+.xm .nv::after{content:"";position:absolute;z-index:-1;left:-8%;right:-8%;bottom:-1px;height:clamp(96px,13vw,170px);background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.xm .nv-pic img{filter:drop-shadow(0 14px 10px rgba(60,10,20,.32))}
+.xm .nv-pic{margin-bottom:clamp(14px,3vw,40px)}
+.xm .nv-txt{background:none;box-shadow:none;padding:0 0 clamp(120px,15vw,200px)}
+.xm .nv-tag{background:#fff;color:#A3101F}
+.xm .nv p{color:#fff}
+.xm .nv-act button{background:#fff;border-color:#fff;color:#A3101F}
+.xm .nv-act button+button{background:transparent;color:#fff}
+.xm-rama{position:absolute;top:-14px;width:clamp(150px,24vw,330px);pointer-events:none;z-index:-1}
+.xm-rama.l{left:-22px}.xm-rama.r{right:-22px;transform:scaleX(-1)}
+.xm .card.es-nuevo .ph::after,.xm #subrow a.es-nuevo::after{background:#A3101F}
+
+.xm-mesa{background:var(--bg);padding-block:clamp(20px,4vh,40px) clamp(44px,8vh,84px)}
+.xm-mesa .in{max-width:1160px;margin:0 auto}
+.xm-mesa h2{font-family:var(--famo-display);font-weight:800;font-size:clamp(28px,3.4vw,46px);line-height:1.05;letter-spacing:-.012em;color:#7D0C18;text-wrap:balance;margin:0 0 8px}
+.xm-mesa p.t{font-size:16.5px;line-height:1.5;color:var(--ink-2);margin:0 0 24px;max-width:62ch}
+@media(max-width:760px){
+  .xm .nv-in{padding-top:76px;gap:18px}
+  .xm .nv-txt{order:-1;padding:0}
+  .xm .nv-pic{margin-bottom:18px}
+  .xm-luces{height:46px}.xm-luces svg{height:46px}
+  .xm .lhero .wrap{padding-top:52px}
+  .xm .bcard::before{background-size:124px 18px;height:18px}
+}
+@media(prefers-reduced-motion:reduce){.xm-luces .f{animation:none}.nv-pic img{transition:none}}
