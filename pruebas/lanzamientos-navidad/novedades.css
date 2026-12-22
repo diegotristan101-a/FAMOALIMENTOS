@@ -2,7 +2,7 @@
 
 .nv{position:relative;overflow:hidden;isolation:isolate;color:#14336E;--sq:clamp(44px,5vw,72px);
   background:linear-gradient(90deg,rgba(96,184,232,.42) 50%,transparent 0) 0 0/calc(var(--sq)*2) 100%,linear-gradient(rgba(96,184,232,.42) 50%,transparent 0) 0 0/100% calc(var(--sq)*2),#fff}
-.nv-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);align-items:center;gap:clamp(20px,4vw,56px);padding-block:clamp(40px,8vh,84px)}
+.nv-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);align-items:center;gap:clamp(20px,4vw,56px);padding-block:clamp(40px,calc(8 * var(--vh)),84px)}
 .nv-pic{display:block;border:0;background:none;padding:0;cursor:pointer;position:relative;width:100%}
 .nv-pic img{position:relative;display:block;width:100%;height:auto;aspect-ratio:var(--ar,1.7);object-fit:cover;object-position:50% var(--oy,60%);filter:drop-shadow(0 18px 16px rgba(20,51,110,.28));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .nv-pic:hover img{transform:translateY(-6px)}
@@ -37,13 +37,13 @@
 .xm-nieve.xm-frente{z-index:2}
 .lhero.xm-juego{cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .lhero.xm-juego:active{cursor:grabbing}
-.xm .lhero .wrap{padding-top:clamp(58px,9vh,96px)}
+.xm .lhero .wrap{padding-top:clamp(58px,calc(9 * var(--vh)),96px)}
 .xm .bhero .wrap{padding-top:58px}
 .xm .bcard::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 26'%3E%3Cpath fill='%23fff' d='M0 0h180v11c-8 0-9 7-17 7s-9-6-17-6-9 13-19 13-10-11-19-11-9 5-17 5-9-8-18-8-10 12-19 12-9-9-18-9-9 5-18 5S8 11 0 11z'/%3E%3C/svg%3E") 0 0/180px 26px repeat-x}
 .xm .bcard i{margin-top:14px}
 
 .xm .nv{background:#A3101F;color:#fff}
-.xm .nv-in{padding-block:clamp(56px,10vh,104px) 0;align-items:end}
+.xm .nv-in{padding-block:clamp(56px,calc(10 * var(--vh)),104px) 0;align-items:end}
 .xm .nv::after{content:"";position:absolute;z-index:-1;left:-8%;right:-8%;bottom:-1px;height:clamp(96px,13vw,170px);background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
 .xm .nv-pic img{filter:drop-shadow(0 14px 10px rgba(60,10,20,.32))}
 .xm .nv-pic{margin-bottom:clamp(14px,3vw,40px)}
