@@ -82,6 +82,7 @@
     sec.innerHTML = (navidad ? rama('l') + rama('r') : '') + `<div class="nv-in">
       <button class="nv-pic" type="button" data-open="${principal[0]}" aria-label="Ver ${t.titulo}"><img src="${IMG[principal[0]]}" alt="${t.titulo}, ${principal[5]}" width="820" height="820" loading="lazy" style="--ar:${t.ar};--oy:${t.oy}"></button>
       <div class="nv-txt"><span class="nv-tag">${navidad ? 'Nuevo para estas fiestas' : 'Nuevo producto'}</span><h2 id="nv-t">${t.titulo}</h2><p>${t.frase}</p>
+      ${PRECIO[principal[0]] != null ? `<p class="nv-pz"><b>${money(PRECIO[principal[0]])}</b> por pieza</p>` : ''}
       <div class="nv-act"><button type="button" data-add="${principal[0]}">Añadir al pedido</button><button type="button" data-open="${principal[0]}">Ver detalles</button></div></div></div>`
       + (NUEVOS.length > 1 ? `<div class="nv-mas">${tarjetas(NUEVOS.slice(1))}</div>` : '');
     if (navidad) {

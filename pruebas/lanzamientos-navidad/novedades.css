@@ -18,6 +18,7 @@
 .nv-tag{display:inline-block;background:#1C438C;color:#fff;border-radius:999px;padding:5px 14px;font-weight:800;font-size:14px}
 .nv h2{font-family:var(--famo-display);font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1;letter-spacing:-.015em;margin:14px 0 12px;text-wrap:balance}
 .nv p{font-size:17px;line-height:1.5;color:#3C4C6B;margin:0 0 20px}
+.nv .nv-pz{margin:-6px 0 18px}.nv-pz b{font-weight:800;font-size:28px;margin-right:4px}
 .nv-act{display:flex;flex-wrap:wrap;gap:10px}
 .nv-act button{min-height:48px;padding:0 22px;border-radius:999px;font:800 15.5px "Montserrat","Segoe UI",system-ui,sans-serif;cursor:pointer;border:2px solid #1C438C;background:#1C438C;color:#fff}
 .nv-act button+button{background:transparent;color:#1C438C}
